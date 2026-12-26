@@ -9,3 +9,5 @@ First-year student learning Git and GitHub.
 - [Projects](projects.md)
 - [Interests](interests.md)
 - [Goals](goals.md)
+
+⭐️ This portfolio is part of my Git and GitHub learning journey.
